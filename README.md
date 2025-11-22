@@ -14,13 +14,13 @@ They must be used strictly in isolated environments that you own and control.
 ## SillyAuthority
 A vulnerable Active Directory lab designed to teach real-world internal attack paths. Explore common weaknesses like AS-REP roasting, Kerberoasting, LLMNR spoofing, anonymous LDAP access, ESC1 certificate issues, and misconfigured permissions such as GenericAll. Chain these vulnerabilities together to move through the domain and ultimately gain full Domain Admin access.
 
-**Name:** SillyAuthority
-**Release Date:** 19 Nov, 2025
-**Author:** Muhammad Zubair
-**Download:** SillyAuthority.ova [drive.google.com](https://drive.google.com/drive/folders/1XId5DdpxgJJox9QtcSIbFcQHZMp4mNQW?usp=sharing) (Size: 6.58GB)
-**Difficulty:** Medium
-**Focus Areas:** Lateral movement, domain privilege escalation, AD misconfigurations, certificate abuse, recon and enumeration.
-**Supported Hypervisors:** VirtualBox VMware Workstation / Fusion
+**Name:** SillyAuthority  
+**Release Date:** 19 Nov, 2025  
+**Author:** Muhammad Zubair  
+**Download:** SillyAuthority.ova [drive.google.com](https://drive.google.com/drive/folders/1XId5DdpxgJJox9QtcSIbFcQHZMp4mNQW?usp=sharing) (Size: 6.58GB)  
+**Difficulty:** Medium  
+**Focus Areas:** Lateral movement, domain privilege escalation, AD misconfigurations, certificate abuse, recon and enumeration.  
+**Supported Hypervisors:** VirtualBox VMware Workstation / Fusion  
 
 ## Who This Labs Is For
 These environments are ideal for learners and professionals such as:
