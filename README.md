@@ -5,7 +5,7 @@ A collection of enterprise-focused offensive security labs designed to simulate 
 All labs are built for learning and defensive understanding only.
 They must be used strictly in isolated environments that you own and control.
 
-## Table of Content
+## Table of Contents
 1. [SillyAuthority](#sillyauthority)
 2. [Who This Labs Is For](#who-this-labs-is-for)
 3. [Future Plans](#future-plans)
@@ -41,7 +41,7 @@ New boxes and updates will be announced through the website.
 **Muhammad Zubair** (bericontraster)  
 **Offensive Security Professional**
 
-🌐 [arcanixsecurity.com](https://www.arcanixsecurity.com/)  
+🌐 [bericontraster.github.io](https://bericontraster.github.io/)  
 📧 [zubair@arcanixsecurity.com](mailto:zubair@arcanixsecurity.com)  
 ✍️ Medium: [medium.com/@bericontraster](https://medium.com/@bericontraster)  
 💬 Discord: bericontraster  
