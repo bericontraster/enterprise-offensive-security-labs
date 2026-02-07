@@ -19,10 +19,10 @@ A vulnerable Active Directory lab designed to teach real-world internal attack p
 **Author:** Muhammad Zubair  
 **Download:** SillyAuthority.ova [drive.google.com](https://drive.google.com/drive/folders/1XId5DdpxgJJox9QtcSIbFcQHZMp4mNQW?usp=sharing) (Size: 6.58GB)  
 **Difficulty:** Medium  
-**Focus Areas:** Lateral movement, domain privilege escalation, AD misconfigurations, certificate abuse, recon and enumeration.  
-**Supported Hypervisors:** VirtualBox VMware Workstation / Fusion  
+**Focus Areas:** Lateral movement, domain privilege escalation, AD misconfigurations, certificate abuse, recon, and enumeration.  
+**Supported Hypervisors:** VirtualBox, VMware Workstation / Fusion  
 
-## Who This Labs Is For
+## Who These Labs Are For
 These environments are ideal for learners and professionals such as:
 - Individuals exploring internal network security
 - Pentesters and red-team trainees (in approved environments)
@@ -30,10 +30,10 @@ These environments are ideal for learners and professionals such as:
 - Professionals strengthening enterprise security awareness
 - Anyone studying realistic corporate attack surfaces safely and legally  
 
-Each scenario is intentionally designed to teach not to enable harmful activity.
+Each scenario is intentionally designed to teach, not to enable, harmful activity.
 
 ## Future Plans
-More advanced vulnerable lab environments will be added over time, all created to support the community’s growth and understanding of enterprise security. Collaboration is always welcome, anyone interested in contributing or co-building labs is encouraged to reach out.
+More advanced vulnerable lab environments will be added over time, all created to support the community’s growth and understanding of enterprise security. Collaboration is always welcome; anyone interested in contributing or co-building labs is encouraged to reach out.
 
 New boxes and updates will be announced through the website.
 
@@ -41,7 +41,7 @@ New boxes and updates will be announced through the website.
 **Muhammad Zubair** (bericontraster)  
 **Offensive Security Professional**
 
-🌐 [bericontraster.github.io](https://bericontraster.github.io/)  
-📧 [zubair@arcanixsecurity.com](mailto:zubair@arcanixsecurity.com)  
+🌐 [bericontraster.com](https://bericontraster.com/)  
+📧 [contact@bericontraster.com](mailto:contact@bericontraster.com)  
 ✍️ Medium: [medium.com/@bericontraster](https://medium.com/@bericontraster)  
 💬 Discord: bericontraster  
