@@ -14,6 +14,8 @@ They must be used strictly in isolated environments that you own and control.
 ## SillyAuthority
 A vulnerable Active Directory lab designed to teach real-world internal attack paths. Explore common weaknesses like AS-REP roasting, Kerberoasting, LLMNR spoofing, anonymous LDAP access, ESC1 certificate issues, and misconfigured permissions such as GenericAll. Chain these vulnerabilities together to move through the domain and ultimately gain full Domain Admin access.
 
+> The writeup is available on [Medium](https://medium.com/@bericontraster/inside-sillyauthority-a-complete-pentest-of-a-purpose-built-ad-lab-7fc6978e18f8).
+
 **Name:** SillyAuthority  
 **Release Date:** 19 Nov, 2025  
 **Author:** Muhammad Zubair  
