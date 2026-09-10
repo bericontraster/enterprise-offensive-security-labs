@@ -17,7 +17,7 @@ They must be used strictly in isolated environments that you own and control.
 
 ## SillyAuthority 
 
-<p align="center">
+<p align="left">
   <img src="assets/media/sillyauthority-cover-by-bericontraster.png" alt="SillyAuthority" width="130">
 </p>
 
@@ -28,12 +28,12 @@ They must be used strictly in isolated environments that you own and control.
 **Author:** Muhammad Zubair (@bericontraster)
 **Download:** `SillyAuthority.ova` [drive.google.com](https://drive.google.com/drive/folders/1XId5DdpxgJJox9QtcSIbFcQHZMp4mNQW?usp=sharing) (Size: 6.58GB)  
 **Difficulty:** Medium  
-**Tags:** `Windows` `Active Directory` `Privilege Escalation`
+**Tags:** `Windows` `Active Directory` `Privilege Escalation`  
 **Supported Hypervisors:** VirtualBox, VMware Workstation / Fusion  
 
 ## Cascading Trust 
 
-<p align="center">
+<p align="left">
   <img src="assets/media/cascading-trust-by-bericontraster.png" alt="SillyAuthority" width="130">
 </p>
 
@@ -44,8 +44,8 @@ They must be used strictly in isolated environments that you own and control.
 **Author:** Muhammad Zubair (@bericontraster)
 **Download:** `Cascading Trust.7z` [drive.google.com](https://drive.google.com/drive/folders/1o8bn4Msu7nkRg5Afcu0eV7eUHtYVUSIa?usp=sharing) (Size: 5.86GB)    
 **Difficulty:** Easy   
-**Tags:** `Windows` `Active Directory` `Privilege Escalation`
-**OVA MD5:** `725506D48E1A879A98623C5A12937417` 
+**Tags:** `Windows` `Active Directory` `Privilege Escalation`  
+**OVA MD5:** `725506D48E1A879A98623C5A12937417`   
 **Supported Hypervisors:** VirtualBox, VMware Workstation / Fusion    
 
 ## Setup Guide
