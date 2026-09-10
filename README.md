@@ -25,7 +25,7 @@ They must be used strictly in isolated environments that you own and control.
 
 **Name:** SillyAuthority  
 **Release Date:** 19 Nov, 2025  
-**Author:** Muhammad Zubair (@bericontraster)
+**Author:** Muhammad Zubair (@bericontraster)  
 **Download:** `SillyAuthority.ova` [drive.google.com](https://drive.google.com/drive/folders/1XId5DdpxgJJox9QtcSIbFcQHZMp4mNQW?usp=sharing) (Size: 6.58GB)  
 **Difficulty:** Medium  
 **Tags:** `Windows` `Active Directory` `Privilege Escalation`  
@@ -41,7 +41,7 @@ They must be used strictly in isolated environments that you own and control.
 
 **Name:** Cascading Trust  
 **Release Date:** 10 Sep, 2026    
-**Author:** Muhammad Zubair (@bericontraster)
+**Author:** Muhammad Zubair (@bericontraster)  
 **Download:** `Cascading Trust.7z` [drive.google.com](https://drive.google.com/drive/folders/1o8bn4Msu7nkRg5Afcu0eV7eUHtYVUSIa?usp=sharing) (Size: 5.86GB)    
 **Difficulty:** Easy   
 **Tags:** `Windows` `Active Directory` `Privilege Escalation`  
